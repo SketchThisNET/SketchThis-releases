@@ -6,9 +6,9 @@
     "notes": "Maintenance release."
   },
   "plugin": {
-    "version": "3.1.3",
-    "url": "https://github.com/SketchThisNET/SketchThis-releases/releases/download/plugin-v3.1.3/SketchThis_v3.1.3.rbz",
-    "sha256": "8baf750bc234c55f51d27d8b0cba9ae70fc25bd333f80106e5e70c42fc44a420",
-    "notes": "Works with the new SketchThis Updater so future versions reach you automatically."
+    "version": "3.1.4",
+    "url": "https://github.com/SketchThisNET/SketchThis-releases/releases/download/plugin-v3.1.4/SketchThis_v3.1.4.rbz",
+    "sha256": "01f99847c19f252c170584c982e4e7cb20b6a8d5330104a4e3667fcae1f0a26d",
+    "notes": "Fixes wall cabinets turning into base cabinets when default settings are on."
   }
 }
